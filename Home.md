@@ -1,1 +1,1 @@
-Submitting Templates for BnD
+[Submitting Templates for BnD](https://github.com/trentdoubledown11/BnD/wiki/Submitting-Templates-for-BnD)
